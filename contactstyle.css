@@ -184,21 +184,53 @@ footer {
 }
 
 /* Mobile layout */
+@media screen and (max-width: 650px) {
+
+    .about-intro {
+        flex-direction: column;
+    }
+
+    .about-photo img {
+        height: 250px;
+    }
+
+    .facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section h2,
+    .fun-facts h2,
+    .christmas-favourites h2,
+    .about-ending h2 {
+        font-size: 28px;
+    }
+
+}
+/* MOBILE VERSION */
+
+@media screen and (max-width: 750px) {
+    .gift-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .gift-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wishlist h2 {
+        font-size: 28px;
+    }
+}
 
 @media screen and (max-width: 600px) {
-
-    .contact-container {
+    .slideshow {
         width: 85%;
-        padding: 20px;
         box-sizing: border-box;
     }
 
-    .contact-hero {
-        height: 200px;
+    .slideshow img {
+        height: 220px;
     }
-
-    .contact-hero-text {
-        font-size: 20px;
-    }
-
 }
