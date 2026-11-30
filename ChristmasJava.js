@@ -2,14 +2,15 @@
 const images = [
     "AHbook.png",
     "KodakFilm.png",
+    "world_peace.png",
     "Pyjamas.png",
     "RecordCleaningKit.png",
     "Job-offer.png",
     "Negative-Sleeves.png",
     "Binder.png",
     "MarvelSkyline.png",
-    "world_peace.png",
-    "Sublimation.png"
+    "Socks.png",
+    "Jeans.png"
 ];
 
 let currentImage = 0;
