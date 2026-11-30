@@ -236,7 +236,165 @@ footer {
 .gift-link:hover {
     background-color: #165B33;
 }
+.about-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
 
+.about-section h2,
+.fun-facts h2,
+.christmas-favourites h2,
+.about-ending h2 {
+    font-family: "Harrington";
+    font-size: 36px;
+    color: #8B0000;
+}
+
+/* INTRODUCTION */
+
+.about-intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 25px;
+    border: 5px outset #8B0000;
+    background-color: rgba(255,255,255,0.65);
+    border-radius: 15px;
+}
+
+.about-photo {
+    flex: 1;
+}
+
+.about-photo img {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: 5px solid #165B33;
+    border-radius: 15px;
+}
+
+.about-text {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+}
+
+.about-text h3 {
+    font-family: "Harrington";
+    color: #8B0000;
+    font-size: 28px;
+}
+
+.about-text p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* FUN FACTS */
+
+.fun-facts {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.fact-card {
+    background-color: rgba(255,255,255,0.7);
+    border: 4px solid #165B33;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.fact-card:hover {
+    transform: translateY(-8px);
+}
+
+.fact-card h3 {
+    font-family: "Harrington";
+    color: #8B0000;
+    font-size: 23px;
+}
+
+.fact-card p {
+    font-size: 18px;
+}
+
+/* CHRISTMAS FAVOURITES */
+
+.christmas-favourites {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+    border: 5px outset red;
+    background-color: rgba(255,255,255,0.65);
+    border-radius: 15px;
+}
+
+.favourite-content p {
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+/* ENDING MESSAGE */
+
+.about-ending {
+    text-align: center;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 25px;
+}
+
+.about-ending p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.merry-christmas {
+    font-family: "Harrington";
+    font-size: 32px !important;
+    color: #8B0000;
+    font-weight: bold;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 650px) {
+
+    .about-intro {
+        flex-direction: column;
+    }
+
+    .about-photo img {
+        height: 250px;
+    }
+
+    .facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section h2,
+    .fun-facts h2,
+    .christmas-favourites h2,
+    .about-ending h2 {
+        font-size: 28px;
+    }
+
+}
 /* MOBILE VERSION */
 
 @media screen and (max-width: 750px) {
