@@ -59,25 +59,34 @@ timer = setInterval(nextImage, 3000);
 
 function updateCountdown() {
 
-    const now = new Date();
-    let christmas = new Date(now.getFullYear(), 11, 25);
+    const countdown = document.getElementById("countdown");
 
-    if (now > christmas) {
-        christmas = new Date(now.getFullYear() + 1, 11, 25);
+    if (!countdown) return;
+
+    const now = new Date();
+
+    let christmas = new Date(
+        now.getFullYear(), 11, 25, 0, 0, 0
+    );
+
+    if (now >= christmas) {
+        christmas = new Date(
+            now.getFullYear() + 1, 11, 25, 0, 0, 0
+        );
     }
 
     const difference = christmas - now;
 
-    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
-    const minutes = Math.floor((difference / (1000 * 60)) % 60);
-    const seconds = Math.floor((difference / 1000) % 60);
+    const days = Math.floor(difference / 86400000);
+    const hours = Math.floor((difference % 86400000) / 3600000);
+    const minutes = Math.floor((difference % 3600000) / 60000);
+    const seconds = Math.floor((difference % 60000) / 1000);
 
-    document.getElementById("countdown").innerHTML =
-        String(days).padStart(2, '0') + ":" +
-        String(hours).padStart(2, '0') + ":" +
-        String(minutes).padStart(2, '0') + ":" +
-        String(seconds).padStart(2, '0');
+    countdown.textContent =
+        String(days).padStart(2, "0") + ":" +
+        String(hours).padStart(2, "0") + ":" +
+        String(minutes).padStart(2, "0") + ":" +
+        String(seconds).padStart(2, "0");
 }
 
 updateCountdown();
