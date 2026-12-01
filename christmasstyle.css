@@ -387,11 +387,11 @@ footer {
     right: 15px;
     z-index: 2000;
 
-    width: 210px;
+    width: 230px;
     height: 75px;
     box-sizing: border-box;
 
-    padding: 5px 10px;
+    padding: 5px;
 
     background-color: rgba(249, 237, 197,0.65);
     border: 4px outset #8B0000;
@@ -404,13 +404,13 @@ footer {
 .christmas-countdown h3 {
     font-family: "Harrington";
     color: #8B0000;
-    font-size: 16px;
+    font-size: 15px;
     margin: 3px 0;
 }
 
 .christmas-countdown #countdown {
     font-family: "Harrington";
-    font-size: 21px;
+    font-size: 19px;
     font-weight: bold;
     color: #165B33;
     margin: 5px 0;
@@ -421,18 +421,18 @@ footer {
 
 @media screen and (max-width: 500px) {
     .christmas-countdown {
-        width: 210px;
+        width: 230px;
         height: 75px;
         right: 15px;
         bottom: 15px;
     }
 
     .christmas-countdown h3 {
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .christmas-countdown #countdown {
-        font-size: 21px;
+        font-size: 19px;
     }
 }
 /* MOBILE RESPONSIVENESS */
