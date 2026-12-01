@@ -61,6 +61,7 @@ function updateCountdown() {
 
     const countdown = document.getElementById("countdown");
 
+    // Stop if this page doesn't have a countdown
     if (!countdown) return;
 
     const now = new Date();
