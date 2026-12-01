@@ -8,6 +8,7 @@ const images = [
     "Job-offer.png",
     "Negative-Sleeves.png",
     "Binder.png",
+    "EitherOr.jpg",
     "MarvelSkyline.png",
     "Socks.png",
     "Jeans.png"
