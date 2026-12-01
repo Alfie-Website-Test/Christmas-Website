@@ -383,62 +383,56 @@ footer {
 
 .christmas-countdown {
     position: fixed;
-    bottom: 20px;
-    right: 20px;
+    bottom: 15px;
+    right: 15px;
     z-index: 2000;
 
-    width: 200px;
-    padding: 15px;
+    width: 190px;
+    padding: 5px 10px;
 
-    background-color: #F9EDC5;
-    border: 5px outset #8B0000;
-    border-radius: 15px;
+    background-color: rgba(249, 237, 197,0.55);
+    border: 4px outset #8B0000;
+    border-radius: 10px;
 
     text-align: center;
 
-    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
 }
 
 .christmas-countdown h3 {
     font-family: "Harrington";
     color: #8B0000;
-    font-size: 19px;
-    margin-top: 5px;
+    font-size: 16px;
+    margin: 5px 0;
 }
 
 .christmas-countdown #countdown {
     font-family: "Harrington";
-    font-size: 24px;
+    font-size: 21px;
     font-weight: bold;
     color: #165B33;
+    margin: 5px 0;
     white-space: nowrap;
-    letter-spacing: 1px;
 }
 
-.countdown-message {
-    font-family: "Harrington";
-    color: #8B0000;
-    font-size: 14px;
-}
-
-/* MOBILE COUNTDOWN */
+/* MOBILE VERSION */
 
 @media screen and (max-width: 500px) {
     .christmas-countdown {
-        width: 150px;
+        width: 165px;
         right: 10px;
         bottom: 10px;
-        padding: 10px;
     }
 
     .christmas-countdown h3 {
-        font-size: 15px;
+        font-size: 14px;
     }
 
     .christmas-countdown #countdown {
-        font-size: 15px;
+        font-size: 18px;
     }
 }
+
 /* MOBILE RESPONSIVENESS */
 
 @media screen and (max-width: 650px) {
