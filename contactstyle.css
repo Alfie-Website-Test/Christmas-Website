@@ -183,6 +183,57 @@ footer {
     margin-top: 40px;
 }
 
+.christmas-countdown {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    z-index: 2000;
+
+    width: 190px;
+    padding: 5px 10px;
+
+    background-color: rgba(249, 237, 197,0.55);
+    border: 4px outset #8B0000;
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+.christmas-countdown h3 {
+    font-family: "Harrington";
+    color: #8B0000;
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.christmas-countdown #countdown {
+    font-family: "Harrington";
+    font-size: 21px;
+    font-weight: bold;
+    color: #165B33;
+    margin: 5px 0;
+    white-space: nowrap;
+}
+
+/* MOBILE VERSION */
+
+@media screen and (max-width: 500px) {
+    .christmas-countdown {
+        width: 165px;
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .christmas-countdown h3 {
+        font-size: 14px;
+    }
+
+    .christmas-countdown #countdown {
+        font-size: 18px;
+    }
+}
 /* Mobile layout */
 @media screen and (max-width: 650px) {
 
